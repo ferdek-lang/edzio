@@ -1,0 +1,5 @@
+nazwa edzio
+wersja 0.1.0
+opis Prosty klient HTTP (GET, POST, JSON, nagłówki, formularze) przez curl
+autor ferdek-lang
+licencja MIT

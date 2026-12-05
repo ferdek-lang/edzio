@@ -1,0 +1,54 @@
+CO JEST KURDE
+
+RYM CYM CYM Odpowiedź: szafka status, ok (2xx), naglowki (nazwy małymi literami), tresc, adres (po przekierowaniach).
+
+RYM CYM CYM Nagłówki z pliku curla (-D): ostatni blok (wcześniejsze to przekierowania i 100 Continue)
+ALE WIE PAN JA ZASADNICZO edzio_naglowki_z
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst
+    CYCU PRZYNIEŚ NO m
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    KRĘCI CEMENT BETONIARA l Z W MORDĘ JEŻA ZNAJDŹ WSZYSTKO NA KANAPIE(W MORDĘ JEŻA ZAMIEŃ NA KANAPIE(tekst, W MORDĘ JEŻA KANAPA Z BAJTÓW([13]), ""), "[^\n]+")
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(l, "HTTP/")
+            RYM CYM CYM nowy blok - zapominamy poprzedni
+            O KURDE MAM POMYSŁA m A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+        AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA CZY SIEDZI NA KANAPIE(l, ":")
+            CYCU PRZYNIEŚ NO p
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GDZIE SIEDZI NA KANAPIE(l, ":")
+            CYCU PRZYNIEŚ NO k, v
+            TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA KANAPA W DÓŁ(W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA POTNIJ KANAPĘ(l, 0, p))), W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA POTNIJ KANAPĘ(l, p BABKA DAWAJ RENTĘ 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(l)))]
+            RYM CYM CYM powtórzony nagłówek (np. set-cookie): wartości po przecinku
+            NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(m, k)
+                O KURDE MAM POMYSŁA v A PROSZĘ BARDZO m[k] BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ v NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA m[k] A PROSZĘ BARDZO v NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ m
+DO WIDZENIA PANU
+
+RYM CYM CYM Treść odpowiedzi jako wartość z JSON-a (błąd, gdy to nie JSON)
+ALE WIE PAN JA ZASADNICZO edzio_json
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO odp
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA WYJMIJ ZE SŁOIKA(odp["tresc"])
+DO WIDZENIA PANU
+
+RYM CYM CYM Nagłówek odpowiedzi po nazwie (wielkość liter bez znaczenia) albo null
+ALE WIE PAN JA ZASADNICZO edzio_naglowek
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO odp, nazwa
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA WYJMIJ Z SZAFKI(odp["naglowki"], W MORDĘ JEŻA KANAPA W DÓŁ(nazwa))
+DO WIDZENIA PANU
+
+RYM CYM CYM Wyjątek, gdy status nie jest 2xx (do łańcuchów: odp = edzio_sprawdz(edzio_get(...)))
+ALE WIE PAN JA ZASADNICZO edzio_sprawdz
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO odp
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE odp["ok"]
+        O KARWASZ TWARZ "HTTP " BABKA DAWAJ RENTĘ odp["status"] BABKA DAWAJ RENTĘ " z " BABKA DAWAJ RENTĘ odp["adres"]
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ odp
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

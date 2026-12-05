@@ -1,0 +1,144 @@
+CO JEST KURDE
+
+RYM CYM CYM Zapytania HTTP przez curl. Opcje (szafka, wszystko nieobowiązkowe):
+RYM CYM CYM   naglowki      szafka nazwa -> wartość
+RYM CYM CYM   parametry     szafka dopisana do adresu (?a=1&b=2, zakodowana)
+RYM CYM CYM   tresc         tekst treści
+RYM CYM CYM   json          wartość wysłana jako JSON (Content-Type: application/json)
+RYM CYM CYM   formularz     szafka wysłana jako application/x-www-form-urlencoded
+RYM CYM CYM   czas          limit w sekundach (domyślnie 30)
+RYM CYM CYM   przekierowania  false - nie idź za 3xx (domyślnie idzie)
+RYM CYM CYM Błąd sieci (brak połączenia, limit czasu, zły adres) to wyjątek; status 4xx/5xx to zwykła odpowiedź.
+RYM CYM CYM Treść i nagłówki idą przez pliki tymczasowe i cudzysłowy powłoki - nic z nich nie wykona się jako polecenie.
+
+ALE WIE PAN JA ZASADNICZO edzio_opcja
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO opcje, nazwa
+    NO JAK NIE JAK TAK opcje TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA WYJMIJ Z SZAFKI(opcje, nazwa)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO edzio_zapytanie
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO metoda, url, opcje
+    CYCU PRZYNIEŚ NO kat
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_katalog()
+    CYCU PRZYNIEŚ NO adres
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_adres("" BABKA DAWAJ RENTĘ url, W MORDĘ JEŻA edzio_opcja(opcje, "parametry"))
+    CYCU PRZYNIEŚ NO czas
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_opcja(opcje, "czas")
+    NO JAK NIE JAK TAK czas TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        O KURDE MAM POMYSŁA czas A PROSZĘ BARDZO 30 NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO k
+    TO NIE SĄ TANIE RZECZY "curl -s -S -X " BABKA DAWAJ RENTĘ W MORDĘ JEŻA OPAKUJ W GAZETĘ(W MORDĘ JEŻA KANAPA DO GÓRY("" BABKA DAWAJ RENTĘ metoda)) BABKA DAWAJ RENTĘ " --max-time " BABKA DAWAJ RENTĘ W MORDĘ JEŻA OPAKUJ W GAZETĘ("" BABKA DAWAJ RENTĘ czas) BABKA DAWAJ RENTĘ " -D " BABKA DAWAJ RENTĘ W MORDĘ JEŻA OPAKUJ W GAZETĘ(kat BABKA DAWAJ RENTĘ "/naglowki") BABKA DAWAJ RENTĘ " -o " BABKA DAWAJ RENTĘ W MORDĘ JEŻA OPAKUJ W GAZETĘ(kat BABKA DAWAJ RENTĘ "/tresc") BABKA DAWAJ RENTĘ " -w '%{http_code} %{url_effective}'"
+    CYCU PRZYNIEŚ NO idz
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_opcja(opcje, "przekierowania")
+    RYM CYM CYM null i false są w Ferdku równe - stąd sprawdzenie typu
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(idz) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "NIC" ALBO JUTRO U ADWOKATA idz
+        O KURDE MAM POMYSŁA k A PROSZĘ BARDZO k BABKA DAWAJ RENTĘ " -L" NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA KANAPA DO GÓRY("" BABKA DAWAJ RENTĘ metoda) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "HEAD"
+        O KURDE MAM POMYSŁA k A PROSZĘ BARDZO k BABKA DAWAJ RENTĘ " -I" NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO naglowki
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_opcja(opcje, "naglowki")
+    NO JAK NIE JAK TAK naglowki TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        O KURDE MAM POMYSŁA naglowki A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM treść: json, formularz albo tekst - przez plik
+    CYCU PRZYNIEŚ NO tresc
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_opcja(opcje, "tresc")
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(NO JAK NIE JAK TAK opcje TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() A DUPA TAM opcje, "json")
+        O KURDE MAM POMYSŁA tresc A PROSZĘ BARDZO W MORDĘ JEŻA ZAPAKUJ DO SŁOIKA(opcje["json"]) NO I GITARA
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(naglowki, "Content-Type")
+            O KURDE MAM POMYSŁA naglowki["Content-Type"] A PROSZĘ BARDZO "application/json" NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA edzio_opcja(opcje, "formularz") PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        O KURDE MAM POMYSŁA tresc A PROSZĘ BARDZO W MORDĘ JEŻA edzio_zapytanie_z(opcje["formularz"]) NO I GITARA
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(naglowki, "Content-Type")
+            O KURDE MAM POMYSŁA naglowki["Content-Type"] A PROSZĘ BARDZO "application/x-www-form-urlencoded" NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK tresc PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        W MORDĘ JEŻA edzio_zapisz(kat BABKA DAWAJ RENTĘ "/wysylane", "" BABKA DAWAJ RENTĘ tresc)
+        O KURDE MAM POMYSŁA k A PROSZĘ BARDZO k BABKA DAWAJ RENTĘ " --data-binary " BABKA DAWAJ RENTĘ W MORDĘ JEŻA OPAKUJ W GAZETĘ("@" BABKA DAWAJ RENTĘ kat BABKA DAWAJ RENTĘ "/wysylane") NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    KRĘCI CEMENT BETONIARA n Z W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(naglowki)
+        O KURDE MAM POMYSŁA k A PROSZĘ BARDZO k BABKA DAWAJ RENTĘ " -H " BABKA DAWAJ RENTĘ W MORDĘ JEŻA OPAKUJ W GAZETĘ(n BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ naglowki[n]) NO I GITARA
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA k A PROSZĘ BARDZO k BABKA DAWAJ RENTĘ " -- " BABKA DAWAJ RENTĘ W MORDĘ JEŻA OPAKUJ W GAZETĘ(adres) NO I GITARA
+    CYCU PRZYNIEŚ NO r
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_sh(k, W MORDĘ JEŻA OPAKUJ W GAZETĘ(kat BABKA DAWAJ RENTĘ "/bledy"))
+    NO JAK NIE JAK TAK r[0] PAN TU NIE MIESZKASZ 0
+        CYCU PRZYNIEŚ NO powod
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA edzio_czytaj(kat BABKA DAWAJ RENTĘ "/bledy"))
+        W MORDĘ JEŻA edzio_sprzatnij(kat)
+        O KARWASZ TWARZ "Edzio nie doszedł do " BABKA DAWAJ RENTĘ adres BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK powod TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO "curl zakończył się kodem " BABKA DAWAJ RENTĘ r[0] A DUPA TAM powod)
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO wynik, spacja
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA WYTRZEP KANAPĘ(r[1]), 0]
+    O KURDE MAM POMYSŁA spacja A PROSZĘ BARDZO W MORDĘ JEŻA GDZIE SIEDZI NA KANAPIE(wynik, " ") NO I GITARA
+    CYCU PRZYNIEŚ NO status
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA POTNIJ KANAPĘ(wynik, 0, spacja))
+    CYCU PRZYNIEŚ NO odp
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("status", status, "ok", status JA JESTEM PONAD TO 200 PIWO I TELEWIZOR status ŁYSA PAŁA 300, "naglowki", W MORDĘ JEŻA edzio_naglowki_z(W MORDĘ JEŻA edzio_czytaj(kat BABKA DAWAJ RENTĘ "/naglowki")), "tresc", W MORDĘ JEŻA edzio_czytaj(kat BABKA DAWAJ RENTĘ "/tresc"), "adres", W MORDĘ JEŻA POTNIJ KANAPĘ(wynik, spacja BABKA DAWAJ RENTĘ 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(wynik)))
+    W MORDĘ JEŻA edzio_sprzatnij(kat)
+    RYM CYM CYM HEAD: curl -I pisze nagłówki tam, gdzie treść
+    NO JAK NIE JAK TAK W MORDĘ JEŻA KANAPA DO GÓRY("" BABKA DAWAJ RENTĘ metoda) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "HEAD"
+        O KURDE MAM POMYSŁA odp["tresc"] A PROSZĘ BARDZO "" NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ odp
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- skróty ----
+
+ALE WIE PAN JA ZASADNICZO edzio_get
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO url
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA edzio_zapytanie("GET", url, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO edzio_head
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO url
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA edzio_zapytanie("HEAD", url, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO edzio_delete
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO url
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA edzio_zapytanie("DELETE", url, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM)
+DO WIDZENIA PANU
+
+RYM CYM CYM treść: tekst idzie jak jest, szafka albo tablica - jako JSON
+ALE WIE PAN JA ZASADNICZO edzio_z_trescia
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO metoda, url, tresc
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(tresc) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "TEKST"
+        I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA edzio_zapytanie(metoda, url, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("tresc", tresc))
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA edzio_zapytanie(metoda, url, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("json", tresc))
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO edzio_post
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO url, tresc
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA edzio_z_trescia("POST", url, tresc)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO edzio_put
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO url, tresc
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA edzio_z_trescia("PUT", url, tresc)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO edzio_patch
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO url, tresc
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA edzio_z_trescia("PATCH", url, tresc)
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

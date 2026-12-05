@@ -1,0 +1,83 @@
+CO JEST KURDE
+RYM CYM CYM Edzio przeciw tests/serwer.py (adres w EDZIO_SERWER)
+O KOGO MOJE PIĘKNE OCZY WIDZĄ babka
+O KOGO MOJE PIĘKNE OCZY WIDZĄ edzio
+
+CYCU PRZYNIEŚ NO s
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO MÓWI SĄSIAD("EDZIO_SERWER")
+
+W MORDĘ JEŻA GRUPA("adres", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    W MORDĘ JEŻA PRZYPADEK("kodowanie", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+        W MORDĘ JEŻA MA BYĆ RÓWNE("piwo%20%26%20%C5%BC%C3%B3%C5%82w-_.~", W MORDĘ JEŻA edzio_koduj("piwo & żółw-_.~"))
+    DO WIDZENIA PANU)
+    W MORDĘ JEŻA PRZYPADEK("parametry", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+        W MORDĘ JEŻA MA BYĆ RÓWNE("http://x/a?ile=2&kto=Ferdek%20K", W MORDĘ JEŻA edzio_adres("http://x/a", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("kto", "Ferdek K", "ile", 2)))
+        W MORDĘ JEŻA MA BYĆ RÓWNE("http://x/a?b=1&c=3", W MORDĘ JEŻA edzio_adres("http://x/a?b=1", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("c", 3)))
+    DO WIDZENIA PANU)
+DO WIDZENIA PANU)
+
+W MORDĘ JEŻA GRUPA("zapytania", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    W MORDĘ JEŻA PRZYPADEK("GET", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+        CYCU PRZYNIEŚ NO odp
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_get(s BABKA DAWAJ RENTĘ "/kanapa")
+        W MORDĘ JEŻA MA BYĆ RÓWNE(200, odp["status"])
+        W MORDĘ JEŻA TAK JEST I KROPKA(odp["ok"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE("Kiepscy", W MORDĘ JEŻA edzio_naglowek(odp, "X-SERWER"))
+        CYCU PRZYNIEŚ NO j
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_json(odp)
+        W MORDĘ JEŻA MA BYĆ RÓWNE("GET", j["metoda"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE("/kanapa", j["sciezka"])
+    DO WIDZENIA PANU)
+    W MORDĘ JEŻA PRZYPADEK("POST z JSON-em", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+        CYCU PRZYNIEŚ NO j
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_json(W MORDĘ JEŻA edzio_post(s BABKA DAWAJ RENTĘ "/piwo", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("ile", 6, "kto", "Ferdek")))
+        W MORDĘ JEŻA MA BYĆ RÓWNE("POST", j["metoda"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE("application/json", j["typ"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE(6, W MORDĘ JEŻA WYJMIJ ZE SŁOIKA(j["tresc"])["ile"])
+    DO WIDZENIA PANU)
+    W MORDĘ JEŻA PRZYPADEK("PUT z tekstem i cudzysłowami", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+        CYCU PRZYNIEŚ NO t
+        TO NIE SĄ TANIE RZECZY "Ferdek's \"piwo\" $(rm -rf /) `x` żółw"
+        W MORDĘ JEŻA MA BYĆ RÓWNE(t, W MORDĘ JEŻA edzio_json(W MORDĘ JEŻA edzio_put(s BABKA DAWAJ RENTĘ "/a", t))["tresc"])
+    DO WIDZENIA PANU)
+    W MORDĘ JEŻA PRZYPADEK("PATCH, DELETE, HEAD", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+        W MORDĘ JEŻA MA BYĆ RÓWNE("PATCH", W MORDĘ JEŻA edzio_json(W MORDĘ JEŻA edzio_patch(s BABKA DAWAJ RENTĘ "/a", "x"))["metoda"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE("DELETE", W MORDĘ JEŻA edzio_json(W MORDĘ JEŻA edzio_delete(s BABKA DAWAJ RENTĘ "/a"))["metoda"])
+        CYCU PRZYNIEŚ NO h
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_head(s BABKA DAWAJ RENTĘ "/a")
+        W MORDĘ JEŻA MA BYĆ RÓWNE(200, h["status"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE("", h["tresc"])
+    DO WIDZENIA PANU)
+    W MORDĘ JEŻA PRZYPADEK("nagłówki, parametry, formularz", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+        CYCU PRZYNIEŚ NO j
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_json(W MORDĘ JEŻA edzio_zapytanie("post", s BABKA DAWAJ RENTĘ "/f", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("naglowki", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("X-Piwo", "Mocny Full"), "parametry", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("a", "b c"), "formularz", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("kto", "Boczek", "co", "1&2"))))
+        W MORDĘ JEŻA MA BYĆ RÓWNE("Mocny Full", j["piwo"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE("/f?a=b%20c", j["sciezka"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE("application/x-www-form-urlencoded", j["typ"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE("co=1%262&kto=Boczek", j["tresc"])
+    DO WIDZENIA PANU)
+DO WIDZENIA PANU)
+
+W MORDĘ JEŻA GRUPA("odpowiedzi", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    W MORDĘ JEŻA PRZYPADEK("404 to odpowiedź, sprawdz rzuca", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+        CYCU PRZYNIEŚ NO odp
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_get(s BABKA DAWAJ RENTĘ "/status/404")
+        W MORDĘ JEŻA MA BYĆ RÓWNE(404, odp["status"])
+        W MORDĘ JEŻA GUZIK PRAWDA(odp["ok"])
+        W MORDĘ JEŻA MA_RZUCIĆ_Z(JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() W MORDĘ JEŻA edzio_sprawdz(odp), "HTTP 404")
+    DO WIDZENIA PANU)
+    W MORDĘ JEŻA PRZYPADEK("przekierowanie", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+        CYCU PRZYNIEŚ NO odp
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA edzio_get(s BABKA DAWAJ RENTĘ "/przekieruj")
+        W MORDĘ JEŻA MA BYĆ RÓWNE("/cel", W MORDĘ JEŻA edzio_json(odp)["sciezka"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE(s BABKA DAWAJ RENTĘ "/cel", odp["adres"])
+        W MORDĘ JEŻA MA BYĆ RÓWNE(302, W MORDĘ JEŻA edzio_zapytanie("GET", s BABKA DAWAJ RENTĘ "/przekieruj", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("przekierowania", GÓWNO PRAWDA))["status"])
+    DO WIDZENIA PANU)
+    W MORDĘ JEŻA PRZYPADEK("błędy sieci", JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+        W MORDĘ JEŻA MA_RZUCIĆ_Z(JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() W MORDĘ JEŻA edzio_get("http://127.0.0.1:1/"), "Edzio nie doszedł")
+        W MORDĘ JEŻA MA_RZUCIĆ_Z(JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ() W MORDĘ JEŻA edzio_zapytanie("GET", s BABKA DAWAJ RENTĘ "/wolno", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("czas", 1)), "Edzio nie doszedł")
+    DO WIDZENIA PANU)
+DO WIDZENIA PANU)
+
+W MORDĘ JEŻA BABKA PODSUMUJ
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE
